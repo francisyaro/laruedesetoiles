@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /data/
+Disallow: /tools/
+
+Sitemap: https://laruedesetoiles.com/sitemap.xml

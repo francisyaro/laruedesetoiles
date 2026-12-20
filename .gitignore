@@ -1,0 +1,26 @@
+# Archives, packs et outils internes
+archives/
+laruedesetoiles-php-pack/
+tools/
+
+# Sauvegardes JSON, documents privés et fichiers temporaires dans data/
+data/laruedesetoiles_mise_a_jour_*.json
+data/*.xlsx
+data/*.jpg
+data/*.txt
+data/etoiles_repo.php
+app/data/etoiles.json
+
+# Assets lourds inutilisés et doublons
+assets/img/page-d-accueil-laruedesetoiles.com
+assets/img/page-d-accueil-laruedesetoiles.png
+assets/img/logo-Rue-des-Etoiles.fw.png
+assets/img/comite/*.jpg.jpg
+
+# Environnement, Vercel, OS & IDE
+.vercel/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.log
