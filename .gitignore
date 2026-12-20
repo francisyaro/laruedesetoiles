@@ -24,3 +24,6 @@ assets/img/comite/*.jpg.jpg
 .DS_Store
 Thumbs.db
 *.log
+
+.vercel
+.env*
